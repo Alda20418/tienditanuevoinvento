@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TiendaVisión — Documento de Diseño Figma (Android & iOS)</title>
+    <meta name="description" content="Documento de diseño UI/UX y especificación de pantallas móviles Android e iOS para app de inventario, ventas por cámara, digitalización de libreta y fiados." />
+    <meta property="og:title" content="TiendaVisión — Documento de Diseño Figma" />
+    <meta property="og:description" content="Especificación completa de pantallas, flujos de cámara, libreta de papel, ventas, fiados y tokens de Figma para Android e iOS." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var key = 'tienda_theme_preference';
+          var saved = localStorage.getItem(key);
+          var root = document.documentElement;
+          if (saved === 'light' || saved === 'dark') {
+            root.setAttribute('data-theme', saved);
+            root.style.colorScheme = saved;
+          } else {
+            root.removeAttribute('data-theme');
+            var prefersDark =
+              window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            root.style.colorScheme = prefersDark ? 'dark' : 'light';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

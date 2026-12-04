@@ -1,0 +1,6 @@
+{
+  "name": "TiendaVisión — Documento de Diseño Figma",
+  "description": "Documento de diseño UI/UX y especificación de pantallas móviles Android e iOS para app de inventario, ventas por cámara, digitalización de libreta y fiados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
