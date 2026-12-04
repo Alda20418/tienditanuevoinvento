@@ -1,0 +1,196 @@
+:root {
+  /* Brand & interactive actions ("qué puedo hacer") */
+  --color-brand: #1F3A5F;
+  --color-brand-hover: #172C49;
+  --color-brand-soft: #E8EEF6;
+  --color-on-brand: #FFFFFF;
+
+  /* Neutral hierarchy */
+  --color-bg: #FAF7F2;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F2EEE6;
+  --color-border: #E4DED2;
+  --color-text-muted: #A39C8E;
+  --color-text-secondary: #6B6558;
+  --color-text-primary: #1B2433;
+
+  /* Business semantics ("cómo va mi negocio") */
+  --color-success: #0B7A55;
+  --color-success-soft: #E3F4EC;
+  --color-warning: #A04A07;
+  --color-warning-soft: #FDF0DC;
+  --color-danger: #C0273D;
+  --color-danger-soft: #FDE8EA;
+  --color-info: #1D5FB8;
+  --color-info-soft: #E6EFFB;
+
+  /* Overlays & device frame */
+  --color-overlay: rgba(27, 36, 51, 0.45);
+  --color-scrim-text: #FFFFFF;
+  --color-bezel: #1B2433;
+
+  /* Typography */
+  --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing scale (4, 8, 12, 16, 24, 32) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Exact Radii per Design System */
+  --radius-sm: 8px;
+  --radius-input: 12px;
+  --radius-md: 12px;
+  --radius-button: 14px;
+  --radius-card: 20px;
+  --radius-lg: 20px;
+  --radius-sheet: 28px;
+  --radius-xl: 28px;
+  --radius-chip: 999px;
+  --radius-full: 9999px;
+
+  /* Elevations (e0 none, e1 subtle card, e2 floating sheet) */
+  --shadow-e0: none;
+  --shadow-e1: 0 1px 2px rgba(27, 36, 51, 0.06);
+  --shadow-e2: 0 12px 32px rgba(27, 36, 51, 0.16);
+  --shadow-card: var(--shadow-e1);
+  --shadow-elevated: var(--shadow-e2);
+}
+
+:root[data-theme="dark"] {
+  --color-brand: #9CBBEA;
+  --color-brand-hover: #B4CDF2;
+  --color-brand-soft: rgba(156, 187, 234, 0.16);
+  --color-on-brand: #0F1522;
+
+  --color-bg: #0F1522;
+  --color-surface: #172033;
+  --color-surface-muted: #1E2940;
+  --color-border: #2A3550;
+  --color-text-muted: #707B93;
+  --color-text-secondary: #A9B1C3;
+  --color-text-primary: #F3EFE7;
+
+  --color-success: #4CC79A;
+  --color-success-soft: rgba(76, 199, 154, 0.16);
+  --color-warning: #F2A65A;
+  --color-warning-soft: rgba(242, 166, 90, 0.16);
+  --color-danger: #FF8A97;
+  --color-danger-soft: rgba(255, 138, 151, 0.16);
+  --color-info: #7FB2F5;
+  --color-info-soft: rgba(127, 178, 245, 0.16);
+
+  --color-overlay: rgba(8, 12, 20, 0.72);
+  --color-bezel: #070B12;
+
+  /* Shadows reduced, replaced by borders in dark mode */
+  --shadow-e1: none;
+  --shadow-e2: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-brand: #9CBBEA;
+    --color-brand-hover: #B4CDF2;
+    --color-brand-soft: rgba(156, 187, 234, 0.16);
+    --color-on-brand: #0F1522;
+
+    --color-bg: #0F1522;
+    --color-surface: #172033;
+    --color-surface-muted: #1E2940;
+    --color-border: #2A3550;
+    --color-text-muted: #707B93;
+    --color-text-secondary: #A9B1C3;
+    --color-text-primary: #F3EFE7;
+
+    --color-success: #4CC79A;
+    --color-success-soft: rgba(76, 199, 154, 0.16);
+    --color-warning: #F2A65A;
+    --color-warning-soft: rgba(242, 166, 90, 0.16);
+    --color-danger: #FF8A97;
+    --color-danger-soft: rgba(255, 138, 151, 0.16);
+    --color-info: #7FB2F5;
+    --color-info-soft: rgba(127, 178, 245, 0.16);
+
+    --color-overlay: rgba(8, 12, 20, 0.72);
+    --color-bezel: #070B12;
+
+    --shadow-e1: none;
+    --shadow-e2: 0 12px 32px rgba(0, 0, 0, 0.45);
+  }
+}
+
+/* Type scale classes in rem for clean 130% OS font scaling (minimum 0.75rem / 12px, tabular figures in DM Mono) */
+.ds-screen-title {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+.ds-card-title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+}
+
+.ds-figure-lg {
+  font-family: var(--font-mono);
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.ds-figure-md {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.ds-body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+
+.ds-label {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.ds-caption {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+}
+
+.ds-mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.ds-mono-caption {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
